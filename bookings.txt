@@ -1,0 +1,7 @@
+Booking ID: 1001
+Customer Name: Shaik Naseema
+Room Number: 101
+Category: Standard
+Amount: Rs.1000.0
+Payment Status: Paid
+-----------------------------
